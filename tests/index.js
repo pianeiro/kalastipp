@@ -7,12 +7,12 @@ describe('index.html', () => {
 		doc = new DOMParser().parseFromString(text, 'text/html');
 	});
 
-	it('tem uma tag section com id #canvas', () => {
+	it('contains a <section> tag with #canvas id', () => {
 		const el = doc.querySelector('section#canvas');
 		expect(el).not.toBeNull();
 	});
 
-	it('a tag section #canvas está vazia', () => {
+	it('the tag section#canvas that exists within it is empty', () => {
 		const el = doc.querySelector('section#canvas');
 		expect(el.innerHTML.trim()).toBe('');
 	});
