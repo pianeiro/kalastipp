@@ -1,4 +1,4 @@
-import { EntryDateParserInterface } from "../../src/domain/EntryDateParserInterface.js";
+import { EntryDateParserInterface } from "../../src/domain/entry-date/EntryDateParserInterface.js";
 
 describe("EntryDateParserInterface:", () => {
     beforeEach(() => {}),
