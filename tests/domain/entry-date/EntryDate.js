@@ -1,4 +1,4 @@
-import { EntryDate } from "../../src/domain/entry-date/EntryDate.js";
+import { EntryDate } from "../../../src/domain/entry-date/EntryDate.js";
 
 describe("EntryDate:", () => {
 
