@@ -18,7 +18,9 @@ Por ser um side-project que não possui ainda prazos ou responsabilidades, está
 - [Versionamento semântico](https://danielkummer.github.io/git-flow-cheatsheet/); e
 - [JSDoc](https://jsdoc.app/)
 
-**Idioma**: Assim como o estudo das boas práticas de programação, a prática do idioma também é um objetivo aqui, então, tudo que é relacionado ao desenvolvimento busca usar o inglês como língua oficial. Isso exclui, pelo menos por enquanto, a interface do usuário e a documentação.
+**Idioma**: Assim como o estudo das boas práticas de programação, a prática do idioma também é um objetivo aqui, então, tudo que é relacionado ao desenvolvimento busca usar o inglês como língua oficial. Isso exclui, pelo menos por enquanto, a interface do usuário e a documentação -- embora a documentação a nível de código também seja em inglês.
+
+**Testes**: Além do Red-Green-Refactor, inerente ao processo de desenvolvimento do TDD, se terá em mente, também, a abordagem [ZOMBIES](https://www.oreilly.com/library/view/use-zombies-in/9781098172732/ch01.html) para a escolha dos casos de test e se construirá os testes unitários tendo em mente o padrão [Triple A](https://medium.com/@pjbgf/title-testing-code-ocd-and-the-aaa-pattern-df453975ab80). Se pretende, também, fazer testes de integração.
 
 ### Stack utilizada e premissas
 Preliminarmente, estou buscando fazer uma aplicação que rode de forma estática, tanto para facilitar a hospedagem quanto para eventualmente ser hospedado com o mínimo de requisitos, sendo assim, estou usando como stack HTML + CSS + JS puro. Eu sei que eventualmente isso pode evoluir para React e TS, e eu estou em paz com isso quando a hora chegar, mas em nome do [YAGNI](https://en.wikipedia.org/wiki/You_aren%27t_gonna_need_it), vou evitar o [over engeneering](https://en.wikipedia.org/wiki/Overengineering) de ter que ficar buildando e subindo código React.
