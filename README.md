@@ -4,6 +4,10 @@
 
 Este projeto pretende desenvolver uma aplicação de calculadora financeira ao estilo dos serviços públicos já disponíveis -- como [Ferramenta de cálculo do TJRS](https://www.tjrs.jus.br/novo/sistema/ferramenta-de-calculo/), [Projef Web](https://www.jfrs.jus.br/projefweb/), [Juriscalc Web](https://juriscalc.tjdft.jus.br/publico/calculos) e [Calculadora do Cidadão](https://www.bcb.gov.br/meubc/calculadoradocidadao) -- e os privados -- como [Cálculo Exato](https://calculoexato.com.br/), [DrCalc](https://drcalc.net) e [Debit](https://calculadoras.debit.com.br/) -- mas com funcionalidades que, ao menos inicialmente, eu sinto falta ao longo do meu dia a dia e também com o diferencial de ser uma alternativa todas as conveniências de um projeto open source.
 
+## Do nome provisório
+
+O nome provisório do projeto é Kalastipp, o nome é um portmanteau entre o sânscrito "kala" ("tempo", "ponto no tempo", etc.) e "stipp", o lengthening do prefixo "stipulatio" (equivalente a um contrato formal em latim). 
+
 ## Do desenvolvimento
 
 ### Estágio 
